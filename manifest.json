@@ -1,0 +1,8 @@
+{
+  "name": "JoJo Stand Battle",
+  "short_name": "JoJo Battle",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#0a0518",
+  "theme_color": "#1a0a2e"
+}
