@@ -321,18 +321,25 @@
       <div id="rightBtn" class="movebtn">▶</div>
     </div>
 
+     <div id="controls">
+    <div id="moveBtns">...</div>
     <div id="actionBtns">
-      <div class="row">
-        <div id="blockBtn" class="abtn">БЛОК</div>
-      </div>
+      <div class="row"><div id="ultBtn" class="abtn">УЛЬТА</div></div>
+      <div class="row"><div id="blockBtn" class="abtn">БЛОК</div></div>
       <div class="row">
         <div id="dashBtn" class="abtn">РЫВОК</div>
-        <div id="spcBtn" class="abtn"><div class="cd" id="spcCd"></div><span>СПЕЦ</span></div>
+        <div id="spcBtn" class="abtn">...</div>
       </div>
       <div class="row">
-        <div id="atkBtn" class="abtn"><div class="atk-cd" id="atkCd"></div><span>УДАР</span></div>
+        <div id="atkBtn" class="abtn">...</div>
         <div id="jumpBtn" class="abtn">⬆</div>
-          <div id="actionBtns">
+      </div>
+    </div>
+  </div>
+
+  <div id="menu">
+    ...
+  </div></div>
       <div class="row">
         <div id="ultBtn" class="abtn">УЛЬТА</div>
       </div>
@@ -3925,6 +3932,7 @@ buildMenu();
 applyDifficulty('normal');
 updateOrientation();
 lastW = window.innerWidth; lastH = window.innerHeight;
+showMenu();
 loop();
 
 window.addEventListener('resize', () => { updateOrientation(); bgDirty = true; });
